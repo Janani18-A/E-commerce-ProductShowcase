@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,200..900;1,200..900&family=Hubot+Sans:ital,wght@0,200..900;1,200..900&family=Kalnia:wght@100..700&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,200..900;1,200..900&family=Hubot+Sans:ital,wght@0,200..900;1,200..900&family=Kalnia:wght@100..700&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&display=swap"
+        rel="stylesheet">
+
+
+    <!--Service.css-->
+    <style>
+        html,
+        body {
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden;
+            scroll-behavior: smooth;
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-image: linear-gradient(rgba(249, 44, 8, 0.898), rgba(255, 38, 0, 0.988));
+        }
+
+        #arrow {
+            float: right;
+            font-size: 2rem;
+            font-weight: 600;
+            border: none;
+            background-image: linear-gradient(rgba(255, 38, 0, 0.988));
+
+
+        }
+
+        #arrow>a {
+            text-decoration: none;
+
+        }
+
+        .service-main>p {
+            margin-left: 3rem;
+            font-size: 2rem;
+            font-weight: 500;
+
+            font-family: "Hubot Sans", sans-serif;
+        }
+
+        .service-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            margin-top: 2rem;
+            margin-left: 3rem;
+            margin-right: 3rem;
+            padding: 2rem;
+            gap: 2em;
+
+        }
+
+        .grids {
+            border-radius: 5px;
+            background-image: linear-gradient(rgba(255, 255, 255, 0.895));
+            padding: 1.5rem;
+            width: auto;
+            height: auto;
+
+        }
+
+        .grids>p {
+            font-size: 1.3rem;
+            font-weight: 560;
+        }
+
+        .grids>ul>li {
+            font-size: 1.1rem;
+            line-height: 1.8rem;
+            font-weight: 300;
+        }
+
+
+
+        /*MEDIA QUERY MOBILE VIEW*/
+
+        @media screen and (max-width:480px) {
+
+            html,
+            body {
+                margin: 0;
+                padding: 0;
+                overflow-x: hidden;
+
+            }
+
+            #arrow {
+                float: right;
+                font-size: 1.5rem;
+                font-weight: 500;
+
+
+
+            }
+
+            .service-main>p {
+                margin-left: 2rem;
+                font-size: 1.5rem;
+                font-weight: 400;
+
+                font-family: "Hubot Sans", sans-serif;
+            }
+
+            .service-grid {
+                display: grid;
+                grid-template-columns: repeat(2, 1fr);
+                margin-top: 1.5rem;
+                margin-left: 0.2rem;
+                margin-right: 1.8rem;
+                padding: 1.3rem;
+                gap: 1.5em;
+
+
+            }
+
+            .grids {
+                border-radius: 3px;
+                background-image: linear-gradient(rgba(255, 255, 255, 0.895));
+                padding: 1rem;
+                width: 140px;
+                height: auto;
+
+            }
+
+
+            .grids>p {
+                font-size: 0.9rem;
+                font-weight: 510;
+            }
+
+
+            .grids>ul>li {
+                font-size: 0.71rem;
+                line-height: 1.2rem;
+                font-weight: 100;
+
+            }
+
+        }
+    </style>
+
+</head>
+
+<body>
+    <div class="service-main">
+        <button id="arrow"><a href="index.html" target="_blank">⬅️</a></button>
+        <p>Our Services</p>
+        <div class="service-grid">
+
+            <div class="grids">
+                <p>Food Ordering & Delivery</p>
+                <ul>
+                    <li>Browse restaurant menus easily</li>
+                    <li>Add items to your cart with customization</li>
+                    <li>Fast and reliable delivery</li>
+                    <li>Track your order in real-time</li>
+                </ul>
+            </div>
+            <div class="grids">
+                <p>Dealer & Outlet Support</p>
+                <ul>
+                    <li>Locate nearby dealers on map/list</li>
+                    <li>View dealer contact details and working hours</li>
+                    <li>Get directions to dealers</li>
+                    <li>Save favorite dealers for quick access</li>
+                </ul>
+            </div>
+            <div class="grids">
+                <p>Product Assistance</p>
+                <ul>
+                    <li>Guidance on using products effectively</li>
+                    <li>Troubleshooting common issues</li>
+                    <li>Warranty and repair support</li>
+                    <li>Tips and best practices for care</li>
+                </ul>
+            </div>
+            <div class="grids">
+                <p>
+                    Offers & Promotions
+                </p>
+                <ul>
+                    <li>Access seasonal discounts</li>
+                    <li>Loyalty rewards and referral benefits</li>
+                    <li>Special event promotions</li>
+                    <li>Notifications for limited-time offers</li>
+                </ul>
+            </div>
+            <div class="grids">
+                <p>Secure Payments</p>
+                <ul>
+                    <li>Multiple payment methods (cards, Cash)</li>
+                    <li>Safe and encrypted transactions</li>
+                    <li>Easy billing and order history</li>
+                    <li>Quick refunds if needed</li>
+                </ul>
+            </div>
+            <div class="grids">
+                <p>Customer Support</p>
+                <ul>
+                    <li>24/7 assistance for queries and complaints</li>
+                    <li>Multiple contact options (chat, email, phone)</li>
+                    <li>Guidance for order issues</li>
+                    <li>Personalized help and follow-ups</li>
+                </ul>
+            </div>
+
+        </div>
+
+
+
+    </div>
+</body>
+
+</html>

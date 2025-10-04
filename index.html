@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Banana Leaf - Order delicious biryanis, fried rice, poori, prawns and more from your nearest outlet. Easy sign up, fast delivery, and fresh meals every time. Contact us today!">
+
+    <title>Banana Leaf</title>
+    <link rel="icon" type="image/png" href="foods/images/logo-removebg-preview.png">
+
+    <link href="style.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100..900&family=Stalinist+One&display=swap"
+        rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&family=Roboto+Slab:wght@100..900&family=Stalinist+One&display=swap"
+        rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&family=Farro:wght@300;400;500;700&family=Roboto+Slab:wght@100..900&family=Stalinist+One&display=swap"
+        rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cherry+Bomb+One&family=Cinzel:wght@400..900&family=Farro:wght@300;400;500;700&family=Roboto+Serif:ital,opsz,wght@0,8..144,100..900;1,8..144,100..900&family=Roboto+Slab:wght@100..900&family=Stalinist+One&display=swap"
+        rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Akaya+Kanadaka&family=Alan+Sans:wght@300..900&family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="signin.css">
+</head>
+
+<body>
+
+    <div class="logo">
+        <div class="divmain">
+            <div class="title">Banana Leaf
+                <img src="foods/images/logo-removebg-preview.png" alt="logo" id="logoimg">
+            </div>
+            <div class="nav">
+                <div><a href="#mainsection">Home</a></div>
+                <div id="menu-link">Menu
+                    <!--<a href="menu.html" target="_blank">Menu</a>-->
+                </div>
+                <div class="cart">
+                    <img src="foods/images/cart.png" alt="Cart" width="30">
+                    <span id="cart-icon">0</span>
+
+                </div>
+
+                <div id="sign" onclick="Signin()"> <a href="signin.html" target="_blank">Sign Up<img
+                            src="foods/images/signup.png"></a>
+
+                </div>
+
+
+
+                <div class="contact" onclick="Contact()"><a href="#contacts">Contact</a>
+
+                </div>
+                <div id="toast" class="toast"></div>
+            </div>
+            <div class="cont">
+                <p>Enjoy the Delightful Meals!!<br>
+                    Falling in love <span>one bite</span> at a time</p>
+
+            </div>
+            <div class="image">
+                <img src="foods/nonveg/briyanibgs.jpg" alt="food">
+            </div>
+        </div>
+        <div class="main" id="mainsection">
+            <div class="arrow left-arrow">
+                <button id="lbutton">&#8592</button>
+            </div>
+            <div class="maincont" id="scrollcontainer">
+
+                <div class="menu-card">
+                    <img src="foods/nonveg/bri.jpg">
+                    <p>Chicken Briyani</p>
+                    <p><span>Rs.500</span></p>
+                    <div id="mainbutton">
+                        <button id="buttonorder"><span>Order</span></button>
+                    </div>
+                </div>
+                <div class="menu-card"><img src="foods/nonveg/fried rice.jpg">
+                    <p>Fried Rice</p>
+                    <p><span>Rs.499</span></p>
+                    <div id="mainbutton">
+                        <button id="buttonorder"><span>Order</span></button>
+                    </div>
+                </div>
+                <div class="menu-card"><img src="foods/nonveg/prawns.jpg">
+                    <p>Prawn</p>
+                    <p><span>Rs.299</span></p>
+                    <div id="mainbutton">
+                        <button id="buttonorder"><span>Order</span></button>
+                    </div>
+                </div>
+                <div class="menu-card">
+                    <img src="foods/veg/poori.jpg">
+                    <p>Poori</p>
+                    <p><span>Rs.119</span></p>
+                    <div id="mainbutton">
+                        <button id="buttonorder"><span>Order</span></button>
+                    </div>
+
+                </div>
+                <div class="menu-card"> <img src="foods/nonveg/naan.jpg">
+                    <p>Naan</p>
+                    <p><span>Rs.99</span></p>
+                    <div id="mainbutton">
+                        <button id="buttonorder"><span>Order</span></button>
+                    </div>
+
+                </div>
+
+                <div class="menu-card">
+                    <img src="foods/nonveg/ziggy3.avif">
+
+                    <p>Pad Thai</p>
+                    <p><span>Rs.299</span></p>
+                    <div id="mainbutton">
+                        <button id="buttonorder"><span>Order</span></button>
+                    </div>
+                </div>
+                <div class="menu-card">
+                    <img src="foods/veg/ziggy4.avif">
+                    <p>Macroni</p>
+                    <p><span>Rs.199</span></p>
+                    <div id="mainbutton">
+                        <button id="buttonorder"><span>Order</span></button>
+                    </div>
+                </div>
+                <div class="menu-card">
+                    <img src="foods/veg/ziggy5.avif">
+                    <p>Pizza</p>
+                    <p><span>Rs.689</span></p>
+                    <div id="mainbutton">
+                        <button id="buttonorder"><span>Order</span></button>
+                    </div>
+                </div>
+                <div class="menu-card">
+                    <img src="foods/veg/ziggy6.avif">
+                    <p>Dosa</p>
+                    <p><span>Rs.50</span></p>
+                    <div id="mainbutton">
+                        <button id="buttonorder"><span>Order</span></button>
+                    </div>
+                </div>
+                <div class="menu-card">
+                    <img src="foods/veg/ziggy7.avif">
+                    <p>Chicken Tikka</p>
+                    <p><span>Rs.120</span></p>
+                    <div id="mainbutton">
+                        <button id="buttonorder"><span>Order</span></button>
+                    </div>
+
+                </div>
+            </div>
+            <div class="arrow right-arrow">
+                <button id="rbutton">&#8594</button>
+            </div>
+        </div>
+
+        <!--Explore Hotels-->
+
+        <div id="food-places">
+
+            <p class="places-para">Explore Hotels</p>
+            <div class="grid-hotels">
+                <div class="imageplace">
+                    <img src="foods/images/anaadhass.jpg" data-location="Shree Anadhaas">
+                    <p class="grid-para"><img src="foods/images/star.png">4.5</p>
+                    <p>Location:Shree Anadhaas Hotel</p>
+                </div>
+                <div class="imageplace">
+                    <img src="foods/images/delhincr.jpg" data-location="Delhi INN">
+                    <p class="grid-para"><img src="foods/images/star.png">4.4</p>
+                    <p>Location:Delhi INN</p>
+                </div>
+                <div class="imageplace">
+                    <img src="foods/images/greenland.jpg" data-location="Green Land Hotel">
+                    <p class="grid-para"><img src="foods/images/star.png">4.2</p>
+                    <p>Location:Green Land Hotel </p>
+                </div>
+                <div class="imageplace">
+                    <img src="foods/images/habibi.jpg" data-location="Habibi Hotel">
+                    <p class="grid-para"><img src="foods/images/star.png">4.5</p>
+                    <p>Location:Habibi Hotel</p>
+                </div>
+                <div class="imageplace">
+                    <img src="foods/images/Madras DJ.jpg" data-location="Madras DJ Hotel">
+                    <p class="grid-para"><img src="foods/images/star.png">4.9</p>
+                    <p>Location:Madras DJ Hotel</p>
+                </div>
+                <div class="imageplace">
+                    <img src="foods/images/mehfill.jpg" data-location="MehFill Hotel">
+                    <p class="grid-para"><img src="foods/images/star.png">4.6</p>
+                    <p>Location:MehFill Hotel</p>
+                </div>
+                <div class="imageplace">
+                    <img src="foods/images/Mumbai Taj.jpg" data-location="Mumbai Taj">
+                    <p class="grid-para"><img src="foods/images/star.png">4.1</p>
+                    <p>Location:Mumbai Taj</p>
+                </div>
+                <div class="imageplace">
+                    <img src="foods/images/raasi.jpg" data-location="Raasi Hotel">
+                    <p class="grid-para"><img src="foods/images/star.png">4.6</p>
+                    <p>Location:Raasi Hotel</p>
+                </div>
+                <div class="imageplace">
+                    <img src="foods/images/ramana.jpg" data-location="Ramana Hotel">
+                    <p class="grid-para"><img src="foods/images/star.png">4.2</p>
+                    <p>Location:Ramana Hotel</p>
+                </div>
+                <div class="imageplace">
+                    <img src="foods/images/a2b.jpg" data-location="Adayar Aanantha Bhavan">
+                    <p class="grid-para"><img src="foods/images/star.png">4.3</p>
+                    <p>Location:Adayar Aanantha Bhavan</p>
+                </div>
+                <div class="imageplace">
+                    <img src="foods/images/tantara.jpg" data-location="Tantara Hotel">
+                    <p class="grid-para"><img src="foods/images/star.png">4.5</p>
+                    <p>Location:Tantara Hotel</p>
+                </div>
+                <div class="imageplace">
+                    <img id="mus" src="foods/images/kannappa.jpg" data-location="Kannappa Hotel">
+                    <p class="grid-para"><img src="foods/images/star.png">4.1</p>
+                    <p>Location:Kannappa Hotel</p>
+                </div>
+
+            </div>
+
+
+        </div>
+
+
+        <div class="offer-timer">
+
+            <div id="timer">
+                00:00:00
+            </div>
+
+
+        </div>
+        <div id="offercontent">
+            Tick-tock,taste-time!⌛<br>
+            Get it before it's gone!!
+        </div>
+
+
+        <div class="footer" id="contacts">
+
+            <p id="contactinfo">Contact us:<br> +9128775939</p><br>
+            <p id="quote">Authentic flavors 😋Leaf-wrapped love!!</p>
+            <div id="images">
+
+                <a href="https://facebook.com" target="_blank"> <img class="social-icon"
+                        src="foods/veg/facebook-removebg-preview.png" alt="facebook"></a>
+
+                <a href="https://twitter.com" target="_blank"> <img class="social-icon"
+                        src="foods/veg/twitter-removebg-preview.png" alt="twitter"></a>
+
+
+                <a href="https://linkedin.com" target="_blank">
+                    <img src="foods/veg/linkedin-removebg-preview.png" alt="LinkedIn" class="social-icon">
+                </a>
+            </div>
+            <p id="copy">&copy 2025 Banana Leaf. All rights reserved | Privacy policy</p>
+            <div id="support">
+                <li id="list">Support</li>
+                <li><a href="faq.html" target="_blank">FAQ</a></li>
+                <li><a href="dealer.html" target="_blank">Locate A Dealer</a></li>
+
+                <li><a href="service.html" target="_blank">Our Services</a></li>
+            </div>
+
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

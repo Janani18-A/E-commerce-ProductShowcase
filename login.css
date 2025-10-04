@@ -1,0 +1,125 @@
+body {
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 120vh;
+  min-height:100vh;
+  
+  font-family: Arial, sans-serif;
+}
+
+#login-section {
+  background: rgba(237, 73, 8, 0.832);
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  width: 320px;
+  padding: 30px;
+  color:white;
+  font-size: 19px;
+  font-weight: 600;
+}
+
+#login-form label {
+  align-self: flex-start;
+  margin: 5px 0 3px;
+  font-size: 18px;
+  font-weight: 400;
+}
+
+#login-form input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border: none;
+  outline: none;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+  font-size: 16px;
+}
+
+#login-form input::placeholder {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+#login-button {
+  margin-top: 10px;
+  width: 100%;
+  height: 40px;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #fefdfef9, #fefcfcce);
+  color: rgba(10, 10, 10, 0.927);
+  font-size: 17px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+#login-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.334);
+}
+
+.sign-p {
+  text-align: center;
+  margin-top: 10px;
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.sign-p a {
+  color: #e5e2e8;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.2s ease;
+}
+
+.sign-p a:hover {
+  color: white;
+}
+@media screen and (max-width:480px){
+ html, body{
+    overflow-x:hidden;
+    overflow-y:hidden;
+    
+  }
+  body{
+    height:auto;
+    margin:0;
+  }
+#login-section{
+  border-radius:20px;
+  width: 70%;
+  padding: 26px;
+    box-sizing: border-box;
+  font-size: 15px;
+  font-weight:500;
+}
+#login-form label{
+  margin:3px 0 2px;
+  font-size: 13px;
+  font-weight: 100;
+}
+#login-form input{
+    width: 100%;
+  padding: 10px;
+  margin-bottom: 8px;
+  border-radius:8px;
+  font-size:13px;
+}
+.error-msg{
+  font-size:12px;
+}
+
+}

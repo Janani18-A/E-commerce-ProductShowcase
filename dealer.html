@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Locate a Dealer.Banana Leaf</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,200..900;1,200..900&family=Hepta+Slab:wght@1..900&family=Hubot+Sans:ital,wght@0,200..900;1,200..900&family=Kalnia:wght@100..700&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Philosopher:ital,wght@0,400;0,700;1,400;1,700&family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&display=swap"
+        rel="stylesheet">
+    <!--Dealer.css-->
+    <style>
+        html,
+        body {
+            margin: 0;
+            padding: 0;
+            scroll-behavior: smooth;
+            overflow-x: hidden;
+            min-height: 100vh;
+        }
+
+        .dealer-main {
+            background-color: rgba(255, 255, 255, 0.952);
+
+        }
+
+        #button-arrow {
+
+            float: right;
+
+            border: none;
+            border-radius: 7px;
+            background-color: white;
+
+
+        }
+
+        #button-arrow>a {
+            font-size: 2rem;
+            text-decoration: none;
+            font-weight: 300;
+        }
+
+        .dealer-header {
+            padding: 1.5rem;
+            margin-right: 5rem;
+        }
+
+        #para-header {
+            padding-top: 2rem;
+            margin-left: 4rem;
+            font-size: 1.9rem;
+            font-weight: 600;
+            font-family: "Hubot Sans", sans-serif;
+
+
+        }
+
+        #para-sub {
+            font-size: 1.5rem;
+            font-weight: 600;
+            margin-left: 4rem;
+            font-family: "Hubot Sans", sans-serif;
+        }
+
+        .div-main {
+            padding: 2rem;
+            margin-left: 4rem;
+            width: 80%;
+            height: 130px;
+            background-repeat: no-repeat;
+            background-size: cover;
+            border-radius: 6px;
+            color: rgba(253, 252, 252, 0.915);
+            background-image: linear-gradient(rgba(237, 60, 20, 0.789), rgba(232, 53, 4, 0.925));
+        }
+
+        .div-main>h3 {
+            font-size: 1.4rem;
+            font-family: "Hepta Slab", serif;
+
+
+        }
+
+        .div-main>ul>li {
+            font-size: 1rem;
+
+            font-family: "Crimson Pro", serif;
+
+
+        }
+
+        .dealer-midsection {
+            margin-top: 2rem;
+            margin-left: 6rem;
+            font-size: 1.4rem;
+            padding: 1rem;
+            font-family: "Crimson Pro", "Libre Caslon Text", serif;
+        }
+
+        .dealer-footer {
+            margin-top: 2rem;
+            padding: 1.6rem;
+            border-radius: 8px;
+            width: 70%;
+            height: auto;
+            margin-left: 6rem;
+            background-image: linear-gradient(rgb(250, 42, 5), rgba(255, 64, 0, 0.848));
+        }
+
+        #para-heading {
+            margin-left: 1.2rem;
+            font-size: 1.9rem;
+            font-weight: 200;
+            font-family: "Philosopher", sans-serif;
+            color: white;
+        }
+
+        .dealer-footer>ul>li>span {
+            font-size: 1.2rem;
+            font-weight: 600;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        }
+
+        .dealer-footer>ul>li {
+            padding: 0.2rem;
+            font-size: 1.2rem;
+            font-weight: 100;
+            list-style-type: disc;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        }
+
+
+        /*MEDIA QUERY MOBILE VIEW*/
+
+        @media screen and (max-width:480px) {
+
+            html,
+            body {
+                margin: 0;
+                padding: 0;
+                scroll-behavior: smooth;
+                overflow-x: hidden;
+                min-height: 100vh;
+            }
+
+            #button-arrow {
+
+
+                border-radius: 5px;
+
+
+
+            }
+
+            #button-arrow>a {
+                font-size: 1.5rem;
+                text-decoration: none;
+                font-weight: 200;
+            }
+
+            .dealer-header {
+                padding: 1.1rem;
+                margin-right: 4rem;
+            }
+
+            #para-header {
+                padding-top: 2rem;
+                margin-left: 2rem;
+                font-size: 1.2rem;
+                font-weight: 600;
+                font-family: "Hubot Sans", sans-serif;
+
+
+            }
+
+            #para-sub {
+                font-size: 1.2rem;
+                font-weight: 600;
+                margin-left: 2rem;
+                font-family: "Hubot Sans", sans-serif;
+            }
+
+            .div-main {
+                padding: 1.5rem;
+                margin-left: 2rem;
+                width: 80%;
+                height: auto;
+
+                border-radius: 4px;
+
+            }
+
+            .div-main>h3 {
+                font-size: 1.1rem;
+                font-family: "Hepta Slab", serif;
+
+
+            }
+
+            .div-main>ul>li {
+                font-size: 0.9rem;
+                font-weight: 100;
+                font-family: "Crimson Pro", serif;
+
+
+            }
+
+            .dealer-midsection {
+                margin-top: 1.5rem;
+                margin-left: 2rem;
+                font-size: 1.2rem;
+                padding: 1.1rem;
+                font-family: "Crimson Pro", "Libre Caslon Text", serif;
+            }
+
+
+
+            .dealer-footer {
+                margin-top: 1.5rem;
+                padding: 1.3rem;
+                border-radius: 6px;
+                width: 70%;
+                height: auto;
+                margin-left: 3rem;
+
+            }
+
+            #para-heading {
+                margin-left: 1.0rem;
+                font-size: 1.3rem;
+                font-weight: 350;
+                font-family: "Philosopher", sans-serif;
+                color: white;
+            }
+
+            .dealer-footer>ul>li>span {
+                font-size: 1.1rem;
+                font-weight: 520;
+                font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            }
+
+
+            .dealer-footer>ul>li {
+                padding: 0.3rem;
+                font-size: 1.0rem;
+                font-weight: 100;
+                list-style-type: disc;
+                font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            }
+
+        }
+    </style>
+
+
+
+
+
+</head>
+
+<body>
+    <div class="dealer-main">
+        <button id="button-arrow"><a href="index.html" target="_blank">⬅️</a></button>
+        <div class="dealer-header">
+            <p id="para-header">
+                Welcome To Banana Leaf,Locate A Dealer!!
+            </p>
+            <p id="para-sub">
+                Find your nearest trusted dealer in seconds!
+            </p>
+
+            <div class="div-main">
+                <h3>With our dealer locator, you can:</h3>
+                <ul>
+                    <li>
+                        Search by city, state, or pin code.
+                    </li>
+                    <li>See exact locations on the map.</li>
+                    <li>Access contact information and operating hours.</li>
+                    <li>Explore the services and products available at each dealer.</li>
+                </ul>
+            </div>
+        </div>
+        <div class="dealer-midsection">
+            Whether you need assistance, want to visit in person, or simply want to check availability, our network of
+            verified dealers ensures you’re never far from reliable support.
+        </div>
+        <div class="dealer-footer">
+            <p id="para-heading">Why Choose Our Dealers</p>
+            <ul>
+                <li><span>
+                        Verified & Trusted:</span> Every dealer in our network is carefully verified to ensure quality
+                    service
+                </li>
+                <li><span>
+                        Convenient Locations:</span> Dealers are located in areas near you for easy access.
+
+                </li>
+                <li><span>Comprehensive Services:</span> From product support to repairs, our dealers provide a wide
+                    range of services.</li>
+                <li><span>Direct Contact:</span> Call or email dealers directly through the app for fast assistance.
+                </li>
+                <li><span>Up-to-Date Information:</span> Operating hours, services, and contact details are always
+                    current.</li>
+            </ul>
+        </div>
+
+    </div>
+
+
+
+
+
+</body>
+
+</html>
