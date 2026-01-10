@@ -86,5 +86,5 @@ Order details and total amount are stored in the browser using localStorage and 
 Janani
 
 ```
-git clone
+git clone   https://github.com/Janani18-A/E-commerce-ProductShowcase.git
 ```
